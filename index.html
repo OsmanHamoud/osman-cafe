@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ProBrand Café – Minimal, Warm, Professional</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Calistoga&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+ <script src="script.js" defer></script>
+
+ 
+</head>
+<body class="body-font bg-[var(--beige)] text-[var(--ink)]">
+  <!-- Header -->
+  <header class="fixed top-0 inset-x-0 z-50">
+    <div class="mx-auto max-w-7xl">
+      <div class="mx-4 mt-4 rounded-2xl bg-[var(--beige)]/85 backdrop p-3 card">
+        <div class="flex items-center justify-between">
+          <a href="#home" class="flex items-center gap-2 group">
+            <div class="rounded-xl bg-[var(--olive)] text-white w-9 h-9 grid place-items-center">
+              <!-- Coffee cup icon -->
+              <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M6 8h9a4 4 0 0 1 0 8H6V8Z" stroke="white" stroke-width="1.5"/>
+                <path d="M4 8v6a5 5 0 0 0 5 5h4a5 5 0 0 0 5-5" stroke="white" stroke-width="1.5" opacity=".6"/>
+                <path d="M19 9h1a2 2 0 0 1 0 4h-1" stroke="white" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <span class="title-font text-lg tracking-wide text-[var(--olive)] group-hover:text-[var(--olive-dark)] transition">Osman Café</span>
+          </a>
+          <nav class="hidden md:flex items-center gap-6 text-sm">
+            <a href="#about" class="hover:text-[var(--olive-dark)] text-[var(--olive)]">About</a>
+            <a href="#menu" class="hover:text-[var(--olive-dark)] text-[var(--olive)]">Menu</a>
+            <a href="#offer" class="hover:text-[var(--olive-dark)] text-[var(--olive)]">Student Offer</a>
+            <a href="#gallery" class="hover:text-[var(--olive-dark)] text-[var(--olive)]">Gallery</a>
+            <a href="#reviews" class="hover:text-[var(--olive-dark)] text-[var(--olive)]">Reviews</a>
+            <a href="#contact" class="hover:text-[var(--olive-dark)] text-[var(--olive)]">Find Us</a>
+          </nav>
+          <div class="flex items-center gap-2">
+            <a href="#menu" class="inline-flex items-center gap-2 rounded-full bg-[var(--olive)] px-4 py-2 text-white hover:bg-[var(--olive-dark)] lift">
+              <span>Order Now</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h12M13 6l6 6-6 6" stroke="white" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <!-- Mobile menu -->
+            <button id="menuBtn" class="md:hidden inline-flex items-center justify-center rounded-full border border-[var(--olive)]/30 p-2 text-[var(--olive)] lift" aria-label="Toggle menu">
+              <svg id="menuIcon" class="icon" viewBox="0 0 24 24" fill="none">
+                <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+        <!-- Mobile dropdown -->
+        <div id="mobileNav" class="md:hidden hidden mt-3 pt-3 border-t border-[var(--olive)]/10">
+          <div class="grid gap-2 text-sm">
+            <a href="#about" class="py-2 rounded-lg px-2 hover:bg-[var(--sand)]/60">About</a>
+            <a href="#menu" class="py-2 rounded-lg px-2 hover:bg-[var(--sand)]/60">Menu</a>
+            <a href="#offer" class="py-2 rounded-lg px-2 hover:bg-[var(--sand)]/60">Student Offer</a>
+            <a href="#gallery" class="py-2 rounded-lg px-2 hover:bg-[var(--sand)]/60">Gallery</a>
+            <a href="#reviews" class="py-2 rounded-lg px-2 hover:bg-[var(--sand)]/60">Reviews</a>
+            <a href="#contact" class="py-2 rounded-lg px-2 hover:bg-[var(--sand)]/60">Find Us</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Spacer for fixed header -->
+  <div class="h-28"></div>
+
+  <!-- Hero -->
+  <section id="home" class="mx-auto max-w-7xl px-4">
+    <div class="grid lg:grid-cols-2 gap-8 items-center">
+      <div class="order-2 lg:order-1">
+        <span class="inline-flex items-center gap-2 text-xs px-3 py-1 rounded-full bg-[var(--sand)] text-[var(--olive)] mb-4">
+          <span class="w-2 h-2 rounded-full bg-[var(--clay)]"></span>
+          Fresh • Local • Friendly
+        </span>
+        <h1 class="title-font text-4xl sm:text-5xl leading-tight text-[var(--olive)]">
+          Osman Café
+        </h1>
+        <p class="mt-4 text-[var(--ink)]/80 max-w-prose">
+          A cozy spot for students and employees. Grab a nourishing bite, sip specialty coffee, and recharge in a warm, minimalist space.
+        </p>
+        <div class="mt-6 flex flex-wrap items-center gap-3">
+          <a href="#menu" class="inline-flex items-center gap-2 rounded-full bg-[var(--olive)] px-6 py-3 text-white hover:bg-[var(--olive-dark)] lift">
+            Order Now
+            <svg class="icon" viewBox="0 0 24 24" fill="none">
+              <path d="M5 12h12M13 6l6 6-6 6" stroke="white" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a href="#about" class="inline-flex items-center gap-2 rounded-full border border-[var(--olive)]/30 px-6 py-3 text-[var(--olive)] hover:bg-[var(--sand)]/60 lift">
+            Learn More
+          </a>
+        </div>
+        <div class="mt-6 flex items-center gap-6 text-sm text-[var(--ink)]/70">
+          <div class="flex items-center gap-2">
+            <svg class="icon" viewBox="0 0 24 24" fill="none"><path d="M5 12l5 5L20 7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Fast pick-up
+          </div>
+          <div class="flex items-center gap-2">
+            <svg class="icon" viewBox="0 0 24 24" fill="none"><path d="M12 3v18M3 12h18" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            Veg & GF options
+          </div>
+        </div>
+      </div>
+      <!-- Hero visual: appetizing food tiles (CSS backgrounds) -->
+      <div class="order-1 lg:order-2">
+        <div class="grid grid-cols-3 gap-3">
+          <div class="col-span-2 h-40 sm:h-48 rounded-2xl gallery-tile card"
+               style="background-image:url(images/1.avif);"
+               aria-label="Fresh croissant and coffee"></div>
+          <div class="h-40 sm:h-48 rounded-2xl gallery-tile card"
+               style="background-image:url('images/2.avif');"
+               aria-label="Healthy bowl"></div>
+          <div class="h-40 sm:h-48 rounded-2xl gallery-tile card"
+               style="background-image:url('images/3.avif');"
+               aria-label="Fresh salad"></div>
+          <div class="col-span-2 h-40 sm:h-48 rounded-2xl gallery-tile card"
+               style="background-image:url('images/4.avif');"
+               aria-label="Sandwich and latte art"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="mx-auto max-w-7xl px-4 mt-16">
+    <div class="rounded-3xl bg-white/70 p-6 sm:p-8 card">
+      <div class="flex flex-col md:flex-row gap-6 md:items-center">
+        <div class="md:w-2/3">
+          <h2 class="title-font text-2xl text-[var(--olive)] underline-accent">About</h2>
+          <p class="mt-4 text-[var(--ink)]/80">
+            We’re a campus-friendly café serving honest food and specialty coffee.
+            Designed for focus and friendly chats, our menu balances comfort and nourishment—perfect between lectures or during office breaks.
+          </p>
+        </div>
+        <div class="md:w-1/3 grid grid-cols-3 gap-3">
+          <!-- Simple icon stats -->
+          <div class="rounded-xl bg-[var(--sand)]/60 p-3 text-center">
+            <div class="mx-auto mb-1 w-8 h-8 rounded-lg bg-[var(--olive)]/10 grid place-items-center">
+              <svg class="icon text-[var(--olive)]" viewBox="0 0 24 24" fill="none"><path d="M4 17h16M6 10h12" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </div>
+            <div class="text-sm font-semibold">Fast</div>
+          </div>
+          <div class="rounded-xl bg-[var(--sand)]/60 p-3 text-center">
+            <div class="mx-auto mb-1 w-8 h-8 rounded-lg bg-[var(--olive)]/10 grid place-items-center">
+              <svg class="icon text-[var(--olive)]" viewBox="0 0 24 24" fill="none"><path d="M12 2l3 7h7l-5.5 4 2 7L12 17l-6.5 3 2-7L2 9h7l3-7z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>
+            </div>
+            <div class="text-sm font-semibold">Quality</div>
+          </div>
+          <div class="rounded-xl bg-[var(--sand)]/60 p-3 text-center">
+            <div class="mx-auto mb-1 w-8 h-8 rounded-lg bg-[var(--olive)]/10 grid place-items-center">
+              <svg class="icon text-[var(--olive)]" viewBox="0 0 24 24" fill="none"><path d="M12 7v10M7 12h10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </div>
+            <div class="text-sm font-semibold">Healthy</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu -->
+  <section id="menu" class="mx-auto max-w-7xl px-4 mt-16">
+    <div class="flex items-end justify-between">
+      <h2 class="title-font text-2xl text-[var(--olive)] underline-accent">Menu</h2>
+      <span class="hidden sm:inline-flex items-center gap-2 text-xs px-3 py-1 rounded-full bg-[var(--clay)]/10 text-[var(--clay)]">
+        Seasonal ingredients
+      </span>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6 mt-6">
+      <!-- Coffee & Drinks -->
+      <div class="rounded-3xl bg-white p-6 card lift">
+        <div class="flex items-center justify-between">
+          <h3 class="font-semibold text-[var(--olive)]">Coffee & Drinks</h3>
+          <svg class="icon text-[var(--olive)]" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 8h9a4 4 0 0 1 0 8H6V8Z" stroke="currentColor" stroke-width="1.5"/><path d="M19 9h1a2 2 0 0 1 0 4h-1" stroke="currentColor" stroke-width="1.5"/></svg>
+        </div>
+        <ul class="mt-4 space-y-3 text-sm">
+          <li class="flex justify-between"><span>Espresso</span><span class="text-[var(--olive)] font-semibold">$2.50</span></li>
+          <li class="flex justify-between"><span>Cappuccino</span><span class="text-[var(--olive)] font-semibold">$3.50</span></li>
+          <li class="flex justify-between"><span>Latte (Oat/Almond)</span><span class="text-[var(--olive)] font-semibold">$4.00</span></li>
+          <li class="flex justify-between"><span>Iced Matcha</span><span class="text-[var(--olive)] font-semibold">$4.20</span></li>
+        </ul>
+      </div>
+      <!-- Bowls & Salads -->
+      <div class="rounded-3xl bg-white p-6 card lift">
+        <div class="flex items-center justify-between">
+          <h3 class="font-semibold text-[var(--olive)]">Bowls & Salads</h3>
+          <svg class="icon text-[var(--olive)]" viewBox="0 0 24 24" fill="none"><path d="M4 12a8 8 0 0 0 16 0H4z" stroke="currentColor" stroke-width="1.5"/><path d="M6 10c2-3 10-3 12 0" stroke="currentColor" stroke-width="1.5" opacity=".6"/></svg>
+        </div>
+        <ul class="mt-4 space-y-3 text-sm">
+          <li class="flex justify-between"><span>Green Power Bowl</span><span class="text-[var(--olive)] font-semibold">$8.50</span></li>
+          <li class="flex justify-between"><span>Roasted Veg Salad</span><span class="text-[var(--olive)] font-semibold">$7.80</span></li>
+          <li class="flex justify-between"><span>Protein Quinoa</span><span class="text-[var(--olive)] font-semibold">$9.20</span></li>
+        </ul>
+      </div>
+      <!-- Sandwiches & Bakes -->
+      <div class="rounded-3xl bg-white p-6 card lift">
+        <div class="flex items-center justify-between">
+          <h3 class="font-semibold text-[var(--olive)]">Sandwiches & Bakes</h3>
+          <svg class="icon text-[var(--olive)]" viewBox="0 0 24 24" fill="none"><path d="M4 9h16v8a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3V9z" stroke="currentColor" stroke-width="1.5"/><path d="M7 6h10" stroke="currentColor" stroke-width="1.5"/></svg>
+        </div>
+        <ul class="mt-4 space-y-3 text-sm">
+          <li class="flex justify-between"><span>Turkey Avocado</span><span class="text-[var(--olive)] font-semibold">$6.90</span></li>
+          <li class="flex justify-between"><span>Caprese Ciabatta</span><span class="text-[var(--olive)] font-semibold">$6.40</span></li>
+          <li class="flex justify-between"><span>Butter Croissant</span><span class="text-[var(--olive)] font-semibold">$2.90</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Student Offer -->
+  <section id="offer" class="mx-auto max-w-7xl px-4 mt-16">
+    <div class="rounded-3xl bg-gradient-to-r from-[var(--sand)] to-[var(--beige)] p-6 sm:p-8 card relative overflow-hidden">
+      <div class="absolute -right-10 -top-10 w-40 h-40 rounded-full bg-[var(--clay)]/10"></div>
+      <div class="absolute right-6 top-6">
+        <span class="inline-flex items-center gap-2 text-xs px-3 py-1 rounded-full bg-[var(--clay)] text-white animate-[pulseSoft_2.8s_ease-in-out_infinite]">
+          Limited-time
+        </span>
+      </div>
+      <div class="grid md:grid-cols-2 gap-6 items-center relative">
+        <div>
+          <h2 class="title-font text-2xl text-[var(--olive)]">Student Offer</h2>
+          <p class="mt-3 text-[var(--ink)]/80">Show a valid student ID and enjoy a discount on any drink or lunch combo.</p>
+          <ul class="mt-4 text-sm space-y-2 text-[var(--ink)]/80">
+            <li class="flex items-center gap-2"><svg class="icon text-[var(--olive)]" viewBox="0 0 24 24" fill="none"><path d="M5 12l5 5L20 7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>15% off drinks</li>
+            <li class="flex items-center gap-2"><svg class="icon text-[var(--olive)]" viewBox="0 0 24 24" fill="none"><path d="M5 12l5 5L20 7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>$2 off lunch bowls</li>
+          </ul>
+          <a href="#contact" class="mt-5 inline-flex items-center gap-2 rounded-full bg-[var(--olive)] px-5 py-3 text-white hover:bg-[var(--olive-dark)] lift">Claim at Counter</a>
+        </div>
+        <div class="rounded-2xl h-48 md:h-56 gallery-tile card"
+             style="background-image:url('images/5.avif');"
+             aria-label="Students enjoying coffee"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="mx-auto max-w-7xl px-4 mt-16">
+    <h2 class="title-font text-2xl text-[var(--olive)] underline-accent">Photo Gallery</h2>
+    <div class="mt-6 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
+      <div class="rounded-xl h-36 md:h-40 gallery-tile card"
+           style="background-image:url('images/g-1.avif');"
+           aria-label="Breakfast plate"></div>
+      <div class="rounded-xl h-36 md:h-40 gallery-tile card"
+           style="background-image:url('images/g-2.avif');"
+           aria-label="Pour over coffee"></div>
+      <div class="rounded-xl h-36 md:h-40 gallery-tile card"
+           style="background-image:url('images/g-3.avif');"
+           aria-label="Fresh greens"></div>
+      <div class="rounded-xl h-36 md:h-40 gallery-tile card"
+           style="background-image:url('images/g-4.avif');"
+           aria-label="Pastries selection"></div>
+      <div class="rounded-xl h-36 md:h-40 gallery-tile card"
+           style="background-image:url('images/g-5.avif');"
+           aria-label="Coffee art"></div>
+      <div class="rounded-xl h-36 md:h-40 gallery-tile card"
+           style="background-image:url('images/g-6.avif');"
+           aria-label="Hearty bowl"></div>
+      <div class="rounded-xl h-36 md:h-40 gallery-tile card"
+           style="background-image:url('images/g-7.avif');"
+           aria-label="Sandwich close-up"></div>
+      <div class="rounded-xl h-36 md:h-40 gallery-tile card"
+           style="background-image:url('images/g-8.avif');"
+           aria-label="Breakfast repeat"></div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section id="reviews" class="mx-auto max-w-7xl px-4 mt-16">
+    <h2 class="title-font text-2xl text-[var(--olive)] underline-accent">Customer Reviews</h2>
+    <div class="mt-6 grid md:grid-cols-3 gap-6">
+      <div class="rounded-3xl bg-white p-6 card">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-[var(--olive)]/15 grid place-items-center">
+            <span class="title-font text-[var(--olive)]">A</span>
+          </div>
+          <div>
+            <div class="font-semibold">Omar Ali.</div>
+            <div class="text-xs text-[var(--ink)]/60">Computer Science</div>
+          </div>
+        </div>
+        <p class="mt-4 text-[var(--ink)]/80">Perfect study break. Great coffee and quick bites—love the student discount!</p>
+        <div class="mt-3 text-[var(--clay)]">★★★★★</div>
+      </div>
+      <div class="rounded-3xl bg-white p-6 card">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-[var(--olive)]/15 grid place-items-center">
+            <span class="title-font text-[var(--olive)]">M</span>
+          </div>
+          <div>
+            <div class="font-semibold">Maryam Abdi.</div>
+            <div class="text-xs text-[var(--ink)]/60">Facilities Team</div>
+          </div>
+        </div>
+        <p class="mt-4 text-[var(--ink)]/80">Friendly staff and fresh salads. The space feels calm and professional.</p>
+        <div class="mt-3 text-[var(--clay)]">★★★★★</div>
+      </div>
+      <div class="rounded-3xl bg-white p-6 card">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-[var(--olive)]/15 grid place-items-center">
+            <span class="title-font text-[var(--olive)]">D</span>
+          </div>
+          <div>
+            <div class="font-semibold">Ali Farah.</div>
+            <div class="text-xs text-[var(--ink)]/60">Marketing</div>
+          </div>
+        </div>
+        <p class="mt-4 text-[var(--ink)]/80">Quick pickup before meetings. The caprese ciabatta is a favorite.</p>
+        <div class="mt-3 text-[var(--clay)]">★★★★☆</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map + Contact -->
+  <section id="contact" class="mx-auto max-w-7xl px-4 mt-16">
+    <h2 class="title-font text-2xl text-[var(--olive)] underline-accent">Find Us</h2>
+    <div class="mt-6 grid lg:grid-cols-2 gap-6">
+      <!-- Map placeholder (SVG) -->
+      <div class="rounded-3xl bg-white p-4 card">
+        <div class="rounded-2xl overflow-hidden border border-[var(--olive)]/10">
+          <div class="relative">
+            <!-- Simple illustrated map using SVG (no external frames) -->
+            <svg viewBox="0 0 600 360" class="w-full h-72 md:h-96">
+              <defs>
+                <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+                  <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#E6DECA" stroke-width="1"/>
+                </pattern>
+              </defs>
+              <rect width="600" height="360" fill="#F7F2E6"/>
+              <rect width="600" height="360" fill="url(#grid)"/>
+              <path d="M50,300 C120,280 180,260 260,250 C340,240 420,245 540,230" stroke="#9C7B59" stroke-width="3" fill="none" opacity="0.6"/>
+              <circle cx="360" cy="210" r="8" fill="#5A6B49"/>
+              <text x="372" y="214" fill="#46563A" font-family="Inter, sans-serif" font-size="14">Osman Café</text>
+            </svg>
+            <div class="absolute left-3 top-3 bg-[var(--sand)]/90 text-[var(--olive)] text-xs px-3 py-1 rounded-full">Campus Center • Level 1</div>
+          </div>
+          <div class="p-4 flex flex-wrap items-center gap-4 text-sm">
+            <div class="flex items-center gap-2">
+              <svg class="icon text-[var(--olive)]" viewBox="0 0 24 24" fill="none"><path d="M12 21s7-4.5 7-10a7 7 0 1 0-14 0c0 5.5 7 10 7 10z" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="11" r="2" fill="currentColor"/></svg>
+              123 Campus Ave
+            </div>
+            <div class="flex items-center gap-2">
+              <svg class="icon text-[var(--olive)]" viewBox="0 0 24 24" fill="none"><path d="M3 5h18v14H3z" stroke="currentColor" stroke-width="1.5"/><path d="M3 7l9 6 9-6" stroke="currentColor" stroke-width="1.5"/></svg>
+              hello@osmanprocafe.com
+            </div>
+            <div class="flex items-center gap-2">
+              <svg class="icon text-[var(--olive)]" viewBox="0 0 24 24" fill="none"><path d="M6 2h12v4H6zM7 8h10v12H7z" stroke="currentColor" stroke-width="1.5"/></svg>
+              Mon–Fri, 7am–6pm
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Contact form -->
+      <div class="rounded-3xl bg-white p-6 card">
+        <h3 class="font-semibold text-[var(--olive)] mb-3">Contact Us</h3>
+        <p class="text-sm text-[var(--ink)]/70 mb-4">Questions or group orders? Send a quick message.</p>
+
+        <!-- Demo disclosure -->
+        <div class="mb-4 text-xs text-[var(--ink)]/60 bg-[var(--sand)]/60 border border-[var(--olive)]/10 rounded-xl p-3">
+          Friendly heads up: This is a demo form. It won’t send emails here.
+        </div>
+
+        <form id="contactForm" class="grid gap-4">
+          <div>
+            <label class="block text-sm mb-1">Name</label>
+            <input type="text" required placeholder="Your name" class="w-full rounded-xl border border-[var(--olive)]/20 bg-[var(--beige)]/60 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[var(--olive)]/30">
+          </div>
+          <div>
+            <label class="block text-sm mb-1">Email</label>
+            <input type="email" required placeholder="you@example.com" class="w-full rounded-xl border border-[var(--olive)]/20 bg-[var(--beige)]/60 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[var(--olive)]/30">
+          </div>
+          <div>
+            <label class="block text-sm mb-1">Message</label>
+            <textarea required rows="4" placeholder="How can we help?" class="w-full rounded-xl border border-[var(--olive)]/20 bg-[var(--beige)]/60 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[var(--olive)]/30"></textarea>
+          </div>
+          <button type="submit" class="inline-flex items-center justify-center gap-2 rounded-full bg-[var(--olive)] px-6 py-3 text-white hover:bg-[var(--olive-dark)] lift">
+            Send Message
+            <svg class="icon" viewBox="0 0 24 24" fill="none"><path d="M4 12l16-8-7 16-2-6-7-2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          </button>
+          <p id="formNote" class="hidden text-sm text-[var(--olive)]">Thanks! Your message was captured locally as a demo.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="mt-16 bg-white/80">
+    <div class="mx-auto max-w-7xl px-4 py-10">
+      <div class="grid md:grid-cols-3 gap-8">
+        <div>
+          <div class="flex items-center gap-2">
+            <div class="rounded-xl bg-[var(--olive)] text-white w-9 h-9 grid place-items-center">
+              <svg class="icon" viewBox="0 0 24 24" fill="none"><path d="M6 8h9a4 4 0 0 1 0 8H6V8Z" stroke="white" stroke-width="1.5"/></svg>
+            </div>
+            <span class="title-font text-lg text-[var(--olive)]">Osman Café</span>
+          </div>
+          <p class="mt-3 text-sm text-[var(--ink)]/70">Minimal, warm, and professional—right on campus.</p>
+        </div>
+        <div>
+          <h4 class="font-semibold text-[var(--olive)]">Opening Hours</h4>
+          <ul class="mt-2 text-sm text-[var(--ink)]/80">
+            <li>Mon–Fri: 7:00 am – 6:00 pm</li>
+            <li>Sat: 8:00 am – 2:00 pm</li>
+            <li>Sun: Closed</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold text-[var(--olive)]">Follow Us</h4>
+          <div class="mt-2 flex items-center gap-3">
+            <a href="#" class="rounded-full p-2 border border-[var(--olive)]/20 hover:bg-[var(--sand)]/60 lift" aria-label="Instagram">
+              <svg class="icon text-[var(--olive)]" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+            </a>
+            <a href="#" class="rounded-full p-2 border border-[var(--olive)]/20 hover:bg-[var(--sand)]/60 lift" aria-label="Facebook">
+              <svg class="icon text-[var(--olive)]" viewBox="0 0 24 24" fill="none"><path d="M15 8h-2a2 2 0 0 0-2 2v2H9v3h2v6h3v-6h2.1l.9-3H14v-1a1 1 0 0 1 1-1h1V8h-1z" stroke="currentColor" stroke-width="1.2"/></svg>
+            </a>
+            <a href="#" class="rounded-full p-2 border border-[var(--olive)]/20 hover:bg-[var(--sand)]/60 lift" aria-label="X">
+              <svg class="icon text-[var(--olive)]" viewBox="0 0 24 24" fill="none"><path d="M4 4l16 16M20 4L4 20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="mt-8 pt-6 border-t border-[var(--olive)]/10 text-xs text-[var(--ink)]/60 flex flex-col sm:flex-row justify-between gap-2">
+        <span>© <span id="year"></span> Osman Café. All rights reserved.</span>
+        <div class="flex gap-4">
+          <a href="#menu" class="hover:text-[var(--olive)]">Menu</a>
+          <a href="#contact" class="hover:text-[var(--olive)]">Contact</a>
+          <a href="#offer" class="hover:text-[var(--olive)]">Student Offer</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+ 
+</body>
+</html>

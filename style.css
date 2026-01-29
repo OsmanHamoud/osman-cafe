@@ -1,0 +1,110 @@
+:root {
+  --beige: #f3ebdd;
+  --olive: #5a6b49;
+  --olive-dark: #46563a;
+  --sand: #e8dfc8;
+  --clay: #9c7b59;
+  --ink: #2c2a28;
+}
+html {
+  scroll-behavior: smooth;
+}
+.title-font {
+  font-family:
+    "Calistoga",
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+}
+.body-font {
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+}
+/* Soft card shadow */
+.card {
+  box-shadow: 0 10px 25px rgba(52, 47, 39, 0.08);
+}
+/* Subtle hover lift */
+.lift {
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+.lift:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(52, 47, 39, 0.12);
+}
+/* Accent underline */
+.underline-accent {
+  position: relative;
+}
+.underline-accent::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 64px;
+  height: 4px;
+  border-radius: 9999px;
+  background: var(--clay);
+}
+/* Fixed header backdrop blur */
+.backdrop {
+  backdrop-filter: saturate(140%) blur(8px);
+}
+/* Simple icon style */
+.icon {
+  width: 22px;
+  height: 22px;
+}
+/* Gallery image behavior */
+.gallery-tile {
+  background-size: cover;
+  background-position: center;
+}
+/* Badge pulse */
+@keyframes pulseSoft {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.04);
+  }
+}
+
+/* Global smooth transitions */
+* {
+  transition: all 0.3s ease-in-out;
+}
+a,
+button {
+  transition:
+    color 0.3s ease,
+    background-color 0.3s ease,
+    transform 0.25s ease;
+}
+.gallery-tile {
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+.gallery-tile:hover {
+  transform: scale(1.03);
+  box-shadow: 0 15px 30px rgba(52, 47, 39, 0.15);
+}
+#mobileNav {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease;
+}
+#mobileNav.open {
+  max-height: 500px; /* assez grand pour le menu */
+}
